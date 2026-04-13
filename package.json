@@ -1,0 +1,57 @@
+{
+  "name": "api-lens",
+  "version": "1.0.1",
+  "description": "Production-ready API request/response logging with built-in UI dashboard for Hono, Express, Koa, and Fastify.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:ui": "cd dashboard-ui && npm run build",
+    "build:lib": "tsup src/index.ts --format cjs,esm --dts",
+    "build": "npm run build:ui && npm run build:lib",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "mongodb": "^6.3.0",
+    "uuidv7": "^1.2.1",
+    "ws": "^8.20.0"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/express": "^4.17.21",
+    "@types/http-errors": "^2.0.5",
+    "@types/node": "^20.10.0",
+    "@types/qs": "^6.15.0",
+    "@types/range-parser": "^1.2.7",
+    "@types/send": "^1.2.1",
+    "@types/webidl-conversions": "^7.0.3",
+    "@types/ws": "^8.18.1",
+    "express": "^4.18.2",
+    "hono": "^4.12.9",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.1.0"
+  },
+  "license": "MIT"
+}
