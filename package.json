@@ -1,6 +1,6 @@
 {
   "name": "api-lens",
-  "version": "1.0.0-beta.0",
+  "version": "1.0.0-beta.1",
   "description": "Production-ready API request/response logging with built-in UI dashboard for Hono, Express, Koa, and Fastify.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
